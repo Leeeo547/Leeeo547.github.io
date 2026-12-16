@@ -22,7 +22,7 @@ repository               : "Leeeo547/Leeeo547.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Haoran (Leo) Liu"
   pronouns         : 
   bio              : "MSc Robotics @ Georgia Tech. Robot learning, manipulation, VLMs."
