@@ -99,11 +99,12 @@ publications:
     venue: IEEE Robotics and Automation Letters (RA-L)
     status: published
     status_text: "Accepted, IEEE Robotics and Automation Letters (RA-L), 2026"
+    teaser: /images/projects/vqactflow.png
     category: published
     date: 2026-06-19
     links:
       arxiv: https://arxiv.org/abs/2606.21600
-      project: https://mleggiero.github.io/vqactflow-website
+      project: https://vqactflow.github.io/vqactflow/
     abstract_short: >-
       VQActFlow tokenizes robot actions with a VQ-VAE and trains a diffusion
       transformer with Variational Flow Matching to predict categorical
@@ -111,16 +112,44 @@ publications:
       policy can be steered at inference time with classifier-free guidance on
       language and a lightweight codebook critic.
     highlights:
-      - "LIBERO-Goal 73.0 → 81.0%; LIBERO-90 80.5% vs. 77.2% (CFM), 72.4% (MT-ACT)."
+      - "LIBERO-Goal 73.0 → 81.0%; LIBERO-90 79.3% vs. 78.3% (CFM), 72.2% (MT-ACT)."
       - "Unitree G1 humanoid, 4 pick-and-place tasks: 23.8 → 57.5% success, wrong-task rate 41.3 → 2.5%."
-      - "ALOHA-style bimanual, 4 contact-rich tasks: 45.0 → 77.5%; the CFM baseline failed all four."
+      - "ALOHA-style bimanual, 4 contact-rich tasks: 67.0 → 82.5% average success; the CFM baseline failed all four."
     my_role:
       - {text: "Led the LIBERO-Goal / LIBERO-90 experiments and the codebook ablation.", own: lead}
       - {text: "Collected the Unitree G1 teleoperation dataset (TWIST2 VR, 140 demos/task) and led G1 deployment and evaluation on four pick-and-place tasks.", own: lead}
-      - {text: "Ran the ALOHA-style bimanual experiments (four contact-rich tasks, 75 demos/task).", own: lead}
+      - {text: "Ran the ALOHA-style bimanual experiments (four contact-rich tasks, 100 demos/task).", own: lead}
       - {text: "Engineered inference latency to 155–350 ms per action chunk on an RTX 5090.", own: lead}
       - {text: "Contributed to the VQ-VAE tokenizer, VFM objective, guidance (CFG + codebook critic), and matched-protocol baseline reproduction (CFM, MT-ACT, VQ-BeT, Discrete Policy + CFG).", own: co}
       - {text: "Co-wrote the manuscript and led the RA-L revision.", own: lead}
+    selected: true
+    visibility: public
+
+  - id: robot-agent-rsi
+    title: "What Matters in Robot Agent RSI: A Systematic Study of Cost, Adaptation and Design"
+    authors: ["Zhigen Zhao*", "Haoran Liu*", "et al."]
+    me: Haoran Liu
+    author_note: "*Equal contribution. Full author list will appear with the arXiv version."
+    venue: Preprint
+    status: preprint
+    status_text: "Preprint, 2026"
+    teaser: /images/projects/robot-agent-rsi.png
+    category: preprints
+    date: 2026-12-15
+    links: {}
+    abstract_short: >-
+      Can a robot agent improve from its own experience while its model weights stay
+      fixed? We study recursive self-improvement (RSI) in simulated open work
+      environments: an agent works through a stream of long-horizon tasks and carries
+      forward only the memory it writes. Held-out tasks are attempted from saved memory
+      and from empty memory, which separates the value of experience from the difficulty
+      of the task and weighs it against its cost.
+    highlights:
+      - "Preliminary results: most agents improve from their own memory in every tested environment, and at least half become cheaper to deploy."
+      - "The harness, more than the model, decides whether memory helps only on practiced layouts or on new ones as well."
+    my_role:
+      - {text: "Co-led the study and designed how the worth of experience is measured.", own: co}
+      - {text: "Main developer of more than half of the simulation environments, many reconstructed from real scenes.", own: lead}
     selected: true
     visibility: public
 
@@ -132,6 +161,7 @@ publications:
     venue: arXiv preprint
     status: preprint
     status_text: "arXiv preprint, September 2026"
+    teaser: /images/projects/robochrono-overview.png
     category: preprints
     date: 2026-09-29
     links:
@@ -174,7 +204,7 @@ experiences:
       slug: robochrono
       order: 1
       title: "RoboChrono: Streaming Task Understanding on Real Robots"
-      teaser: /images/placeholders/robochrono.svg
+      teaser: /images/projects/robochrono-overview.png
       excerpt: "A real-robot benchmark probing whether VLMs understand what a robot is doing right now, and what it should do next."
       body_md: |
         **Context.** Research Intern at General Intelligence Machine (GIM), Jun 2026 – present.

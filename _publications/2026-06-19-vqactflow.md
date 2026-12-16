@@ -4,29 +4,33 @@ title: "VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Ma
 collection: publications
 category: published
 permalink: /publication/2026-06-19-vqactflow
-excerpt: 'Accepted, IEEE Robotics and Automation Letters (RA-L), 2026'
+excerpt: 'Accepted, IEEE Robotics and Automation Letters (RA-L), 2026<br/><img src=''/images/projects/vqactflow.png''>'
 date: 2026-06-19
 venue: 'IEEE Robotics and Automation Letters (RA-L)'
 selected: true
 paperurl: 'https://arxiv.org/abs/2606.21600'
+projecturl: 'https://vqactflow.github.io/vqactflow/'
+teaserurl: '/images/projects/vqactflow.png'
 citation: 'Zhigen Zhao, Mark Leggiero, Yipu Chen, <b>Haoran Liu</b>, Yifan Wu, Huishu Xue, Sirui Zhan, Ye Zhao. VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation. <i>IEEE Robotics and Automation Letters (RA-L)</i>, 2026.'
 ---
+
+<img src='/images/projects/vqactflow.png' alt=''>
 
 VQActFlow tokenizes robot actions with a VQ-VAE and trains a diffusion transformer with Variational Flow Matching to predict categorical distributions over the codebook. Because action modes are discrete, the policy can be steered at inference time with classifier-free guidance on language and a lightweight codebook critic.
 
 **Highlights**
 
-- LIBERO-Goal 73.0 → 81.0%; LIBERO-90 80.5% vs. 77.2% (CFM), 72.4% (MT-ACT).
+- LIBERO-Goal 73.0 → 81.0%; LIBERO-90 79.3% vs. 78.3% (CFM), 72.2% (MT-ACT).
 - Unitree G1 humanoid, 4 pick-and-place tasks: 23.8 → 57.5% success, wrong-task rate 41.3 → 2.5%.
-- ALOHA-style bimanual, 4 contact-rich tasks: 45.0 → 77.5%; the CFM baseline failed all four.
+- ALOHA-style bimanual, 4 contact-rich tasks: 67.0 → 82.5% average success; the CFM baseline failed all four.
 
 **My contributions**
 
 - Led the LIBERO-Goal / LIBERO-90 experiments and the codebook ablation.
 - Collected the Unitree G1 teleoperation dataset (TWIST2 VR, 140 demos/task) and led G1 deployment and evaluation on four pick-and-place tasks.
-- Ran the ALOHA-style bimanual experiments (four contact-rich tasks, 75 demos/task).
+- Ran the ALOHA-style bimanual experiments (four contact-rich tasks, 100 demos/task).
 - Engineered inference latency to 155–350 ms per action chunk on an RTX 5090.
 - Contributed to the VQ-VAE tokenizer, VFM objective, guidance (CFG + codebook critic), and matched-protocol baseline reproduction (CFM, MT-ACT, VQ-BeT, Discrete Policy + CFG).
 - Co-wrote the manuscript and led the RA-L revision.
 
-**Links:** [arXiv](https://arxiv.org/abs/2606.21600) · [Project page](https://mleggiero.github.io/vqactflow-website)
+**Links:** [arXiv](https://arxiv.org/abs/2606.21600) · [Project page](https://vqactflow.github.io/vqactflow/)

@@ -4,13 +4,17 @@ title: "RoboChrono: A Real Robot Benchmark for Streaming Task Understanding"
 collection: publications
 category: preprints
 permalink: /publication/2026-09-29-robochrono
-excerpt: 'arXiv preprint, September 2026'
+excerpt: 'arXiv preprint, September 2026<br/><img src=''/images/projects/robochrono-overview.png''>'
 date: 2026-09-29
 venue: 'arXiv preprint'
 selected: true
 paperurl: 'https://arxiv.org/abs/2609.36605'
+projecturl: 'https://continuity3.github.io/robochrono'
+teaserurl: '/images/projects/robochrono-overview.png'
 citation: 'Yuzhou Wu, Longteng Fan, Zimeng Li, Yu Wanchan, Ting Zhang, Yiyang Ma, Shihao Li, Wei Ying, Jianbin Qin, Jiajian Jing, Fangwen Chen, Yifan Wu, Zichen Zhang, Ruiqi Yang, Weibin Kong, Yihang Xu, <b>Haoran Liu</b>, Zonghang He, Xuyang Liu, YiFan Xiong, Siteng Huang, Tao Xu, Zhuo Xu, Long Chen, Ruoxiang Li. RoboChrono: A Real Robot Benchmark for Streaming Task Understanding. arXiv preprint, September 2026.'
 ---
+
+<img src='/images/projects/robochrono-overview.png' alt=''>
 
 RoboChrono is a real-robot benchmark for streaming task understanding: 39 scenarios, 34,713 instances and ~25 hours of synchronized head- and wrist-camera video from two dual-arm platforms, with seven causal QA tasks (current/next action, frame and view matching, frame ordering, action time localization) evaluated on 18 VLMs.
 

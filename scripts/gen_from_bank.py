@@ -214,6 +214,8 @@ def check_bank(bank: dict, site_root: Path) -> list[str]:
         if _is_hold(p):
             continue
         _check_publication(p, errs)
+        if p.get("teaser") and not (site_root / str(p["teaser"]).lstrip("/")).exists():
+            errs.append(f"publication {pid}: teaser file not found: {p['teaser']}")
 
     seen_exp_ids: set = set()
     seen_slugs: set = set()
@@ -330,7 +332,7 @@ def render_publication(pub: dict) -> tuple[str, str]:
         ("collection", "publications"),
         ("category", _category(pub)),
         ("permalink", f"/publication/{slug}"),
-        ("excerpt", _sq(pub["status_text"])),
+        ("excerpt", _sq(pub["status_text"] + (f"<br/><img src='{pub['teaser']}'>" if pub.get("teaser") else ""))),
         ("date", date),
         ("venue", _sq(pub["venue"])),
         ("selected", "false" if pub.get("selected") is False else "true"),
@@ -338,9 +340,15 @@ def render_publication(pub: dict) -> tuple[str, str]:
     paper = links.get("arxiv") or links.get("pdf")
     if paper:
         fields.append(("paperurl", _sq(paper)))
+    if links.get("project"):
+        fields.append(("projecturl", _sq(links["project"])))
+    if pub.get("teaser"):
+        fields.append(("teaserurl", _sq(pub["teaser"])))
     fields.append(("citation", _sq(citation)))
 
     body = [str(pub.get("abstract_short") or "").strip(), ""]
+    if pub.get("teaser"):
+        body = [f"<img src='{pub['teaser']}' alt=''>", ""] + body
     highlights = pub.get("highlights") or []
     my_role = pub.get("my_role") or []
     if highlights:

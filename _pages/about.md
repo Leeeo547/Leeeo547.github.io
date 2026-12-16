@@ -21,7 +21,9 @@ Selected publications
   <li>
     <a href="{{ base_path }}{{ p.url }}"><b>{{ p.title }}</b></a><br/>
     <small>{{ p.citation }}</small>
+    {% if p.teaserurl %}<br/><img src="{{ base_path }}{{ p.teaserurl }}" alt="" style="max-width: 420px; width: 100%;"><br/>{% endif %}
     {% if p.paperurl %} <a href="{{ p.paperurl }}">[paper]</a>{% endif %}
+    {% if p.projecturl %} <a href="{{ p.projecturl }}">[project page]</a>{% endif %}
   </li>
 {% endfor %}{% endfor %}
 </ul>

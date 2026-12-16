@@ -49,6 +49,7 @@ Publications
 ======
 * Zhigen Zhao, Mark Leggiero, Yipu Chen, <b>Haoran Liu</b>, Yifan Wu, Huishu Xue, Sirui Zhan, Ye Zhao. **VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation**. <i>IEEE Robotics and Automation Letters (RA-L)</i>, 2026. [[arXiv](https://arxiv.org/abs/2606.21600)]
 * <b>Haoran Liu*</b>, et al. **DLONet: Local-to-Global Consistent Occlusion Ordering for Multi-Cable Harness Perception**. Under review, IEEE RA-L.
+* Zhigen Zhao*, <b>Haoran Liu*</b>, et al. **What Matters in Robot Agent RSI: A Systematic Study of Cost, Adaptation and Design**. Preprint, 2026.
 * Yuzhou Wu, Longteng Fan, Zimeng Li, Yu Wanchan, Ting Zhang, Yiyang Ma, Shihao Li, Wei Ying, Jianbin Qin, Jiajian Jing, Fangwen Chen, Yifan Wu, Zichen Zhang, Ruiqi Yang, Weibin Kong, Yihang Xu, <b>Haoran Liu</b>, Zonghang He, Xuyang Liu, YiFan Xiong, Siteng Huang, Tao Xu, Zhuo Xu, Long Chen, Ruoxiang Li. **RoboChrono: A Real Robot Benchmark for Streaming Task Understanding**. arXiv preprint, September 2026. [[arXiv](https://arxiv.org/abs/2609.36605)]
 
 Skills
