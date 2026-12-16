@@ -37,7 +37,7 @@ body { font-family: var(--font-body); line-height: 1.6; }
 h1, h2, h3, h4 { font-family: var(--font-head); text-wrap: balance; letter-spacing: -0.01em; }
 
 #main, .masthead__inner-wrap, .page__footer footer {
-  max-width: 960px;
+  max-width: 1080px;
   box-sizing: border-box;
   padding-left: 24px;
   padding-right: 24px;
@@ -74,7 +74,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); text-wrap: balance; letter-spaci
 
 /* publications and projects */
 .work {
-  display: grid; grid-template-columns: 420px minmax(0, 1fr); gap: 32px; align-items: center;
+  display: grid; grid-template-columns: 540px minmax(0, 1fr); gap: 32px; align-items: center;
   padding: 24px 0; border-top: 1px solid var(--global-border-color);
   p { margin: 0; font-size: 0.94rem; line-height: 1.5; }
 }
@@ -82,7 +82,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); text-wrap: balance; letter-spaci
 .work__figure {
   display: block; background: var(--figure-bg); border: 1px solid var(--global-border-color); border-radius: 6px;
   padding: 8px; transition: border-color 0.15s;
-  img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: contain; }
+  img { display: block; width: 100%; height: auto; max-height: 200px; object-fit: contain; }
   &:hover { border-color: var(--global-link-color); }
 }
 .home .work .work__title, .archive .work .work__title { font-size: 1.08rem; line-height: 1.35; margin: 0 0 0.4em; }
@@ -104,7 +104,7 @@ body { padding-bottom: 0; margin-bottom: 0 !important; }
 .page__footer footer { margin: 0 auto; }
 .page__footer-copyright { font-family: var(--font-body); color: var(--global-text-color-light); }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .intro { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .intro__photo { order: -1; width: 180px; height: 234px; }
   .work { grid-template-columns: minmax(0, 1fr); gap: 16px; }
