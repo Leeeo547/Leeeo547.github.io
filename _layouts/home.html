@@ -19,7 +19,7 @@ layout: default
         <li><a href="https://www.linkedin.com/in/{{ a.linkedin }}">LinkedIn</a></li>
       </ul>
     </div>
-    <img class="intro__photo" src="{{ base_path }}/images/{{ a.avatar }}" alt="Portrait of {{ bank.profile.name }}" fetchpriority="high">
+    <img class="intro__photo" src="{{ base_path }}/images/{{ a.avatar }}?v={{ site.time | date: '%s' }}" alt="Portrait of {{ bank.profile.name }}" fetchpriority="high">
   </header>
 
   <section>
