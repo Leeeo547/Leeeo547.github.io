@@ -4,7 +4,8 @@ title: "What Matters in Robot Agent RSI: A Systematic Study of Cost, Adaptation 
 collection: publications
 category: preprints
 permalink: /publication/2026-12-15-robot-agent-rsi
-excerpt: 'Preprint, 2026<br/><img src=''/images/projects/robot-agent-rsi.png''>'
+excerpt: 'Preprint, 2026'
+authors: 'Zhigen Zhao*, <b>Haoran Liu*</b>, et al.'
 date: 2026-12-15
 venue: 'Preprint'
 selected: true

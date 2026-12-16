@@ -332,7 +332,8 @@ def render_publication(pub: dict) -> tuple[str, str]:
         ("collection", "publications"),
         ("category", _category(pub)),
         ("permalink", f"/publication/{slug}"),
-        ("excerpt", _sq(pub["status_text"] + (f"<br/><img src='{pub['teaser']}'>" if pub.get("teaser") else ""))),
+        ("excerpt", _sq(pub["status_text"])),
+        ("authors", _sq(authors)),
         ("date", date),
         ("venue", _sq(pub["venue"])),
         ("selected", "false" if pub.get("selected") is False else "true"),
@@ -342,6 +343,8 @@ def render_publication(pub: dict) -> tuple[str, str]:
         fields.append(("paperurl", _sq(paper)))
     if links.get("project"):
         fields.append(("projecturl", _sq(links["project"])))
+    if links.get("code"):
+        fields.append(("codeurl", _sq(links["code"])))
     if pub.get("teaser"):
         fields.append(("teaserurl", _sq(pub["teaser"])))
     fields.append(("citation", _sq(citation)))
@@ -370,7 +373,7 @@ def render_publication(pub: dict) -> tuple[str, str]:
 
 def render_portfolio(exp: dict) -> tuple[str, str]:
     page = exp["project_page"]
-    excerpt = f"{page['excerpt']}<br/><img src='{page['teaser']}'>"
+    excerpt = page["excerpt"]
     fields = [
         ("title", _yq(page["title"])),
         ("excerpt", _yq(excerpt)),
@@ -378,6 +381,10 @@ def render_portfolio(exp: dict) -> tuple[str, str]:
         ("permalink", f"/portfolio/{page['slug']}"),
         ("order", str(page.get("order", 99))),
     ]
+    if "/placeholders/" not in page["teaser"]:
+        fields.append(("teaserurl", _sq(page["teaser"])))
+    if page.get("has_paper"):
+        fields.append(("has_paper", "true"))
     body = [page["body_md"].rstrip(), ""]
     return f"{page['slug']}.md", _front_matter(fields) + "\n" + "\n".join(body)
 
@@ -394,7 +401,6 @@ def render_cv(bank: dict, site_root: Path | None = None) -> str:
         ("layout", "archive"),
         ("title", _yq("CV")),
         ("permalink", "/cv/"),
-        ("author_profile", "true"),
         ("redirect_from", "\n  - /resume"),
     ])
     out = [fm, "", "{% include base_path %}", ""]

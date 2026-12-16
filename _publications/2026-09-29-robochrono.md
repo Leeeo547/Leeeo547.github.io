@@ -4,12 +4,14 @@ title: "RoboChrono: A Real Robot Benchmark for Streaming Task Understanding"
 collection: publications
 category: preprints
 permalink: /publication/2026-09-29-robochrono
-excerpt: 'arXiv preprint, September 2026<br/><img src=''/images/projects/robochrono-overview.png''>'
+excerpt: 'arXiv preprint, September 2026'
+authors: 'Yuzhou Wu, Longteng Fan, Zimeng Li, Yu Wanchan, Ting Zhang, Yiyang Ma, Shihao Li, Wei Ying, Jianbin Qin, Jiajian Jing, Fangwen Chen, Yifan Wu, Zichen Zhang, Ruiqi Yang, Weibin Kong, Yihang Xu, <b>Haoran Liu</b>, Zonghang He, Xuyang Liu, YiFan Xiong, Siteng Huang, Tao Xu, Zhuo Xu, Long Chen, Ruoxiang Li'
 date: 2026-09-29
 venue: 'arXiv preprint'
 selected: true
 paperurl: 'https://arxiv.org/abs/2609.36605'
 projecturl: 'https://continuity3.github.io/robochrono'
+codeurl: 'https://github.com/mfan-res/ROBOCHRONO'
 teaserurl: '/images/projects/robochrono-overview.png'
 citation: 'Yuzhou Wu, Longteng Fan, Zimeng Li, Yu Wanchan, Ting Zhang, Yiyang Ma, Shihao Li, Wei Ying, Jianbin Qin, Jiajian Jing, Fangwen Chen, Yifan Wu, Zichen Zhang, Ruiqi Yang, Weibin Kong, Yihang Xu, <b>Haoran Liu</b>, Zonghang He, Xuyang Liu, YiFan Xiong, Siteng Huang, Tao Xu, Zhuo Xu, Long Chen, Ruoxiang Li. RoboChrono: A Real Robot Benchmark for Streaming Task Understanding. arXiv preprint, September 2026.'
 ---

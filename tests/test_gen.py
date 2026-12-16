@@ -165,7 +165,7 @@ def test_render_portfolio_body_only():
     assert "collection: portfolio" in content
     assert "permalink: /portfolio/proj-one" in content
     assert "order: 1" in content
-    assert "/images/placeholders/proj-one.svg" in content
+    assert "placeholders" not in content  # grey placeholders are never shown
     assert "Body **md**." in content
     for b in ("Public ok bullet.", "Pending bullet.", "Secret bullet."):
         assert b not in content
@@ -439,3 +439,10 @@ def test_cv_pdf_button_only_for_real_pdf(site):
     pdf.write_bytes(b"x" * 5000)
     assert "Download PDF" in g.render_cv(MINI_BANK, site_root=site)
     assert "Download PDF" not in g.render_cv(MINI_BANK)
+
+
+def test_render_portfolio_real_teaser_is_shown():
+    exp = copy.deepcopy(MINI_BANK["experiences"][0])
+    exp["project_page"]["teaser"] = "/images/projects/proj-one.png"
+    _, content = g.render_portfolio(exp)
+    assert "teaserurl: '/images/projects/proj-one.png'" in content

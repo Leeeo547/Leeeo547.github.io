@@ -1,0 +1,37 @@
+---
+layout: default
+---
+{% include base_path %}
+{% assign bank = site.data.bank %}
+{% assign a = site.author %}
+<div id="main" role="main" class="home">
+
+  <header class="intro">
+    <div class="intro__text">
+      <h1>{{ bank.profile.name }}</h1>
+      <p class="intro__role">{{ bank.profile.tagline }}</p>
+      {{ bank.profile.bio_long | markdownify }}
+      <ul class="intro__links">
+        <li><a href="mailto:{{ a.email }}">Email</a></li>
+        <li><a href="{{ base_path }}/cv/">CV</a></li>
+        <li><a href="{{ a.googlescholar }}">Google Scholar</a></li>
+        <li><a href="https://github.com/{{ a.github }}">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ a.linkedin }}">LinkedIn</a></li>
+      </ul>
+    </div>
+    <img class="intro__photo" src="{{ base_path }}/images/{{ a.avatar }}" alt="Portrait of {{ bank.profile.name }}" fetchpriority="high">
+  </header>
+
+  <section>
+    <h2>Publications</h2>
+    {% for category in site.publication_category %}{% for p in site.publications reversed %}{% if p.category == category[0] and p.selected %}{% include pub-card.html item=p %}{% endif %}{% endfor %}{% endfor %}
+    <p class="note">* Equal contribution</p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    {% assign projects = site.portfolio | sort: "order" %}
+    {% for p in projects %}{% unless p.has_paper %}{% include pub-card.html item=p %}{% endunless %}{% endfor %}
+  </section>
+
+</div>

@@ -17,25 +17,13 @@ profile:
     Closing the loop between perception, language, and action via learned
     representations and agentic orchestration.
   bio_long: |
-    I am an MSc Robotics student at Georgia Tech (College of Computing), working on
-    robot learning and embodied AI. I am a Graduate Research Assistant in the LIDAR Lab
-    with Prof. Ye Zhao and in Prof. Sehoon Ha's lab, and a Research Intern at
-    General Intelligence Machine (GIM).
+    I work on robots that keep learning from their own experience. My research covers embodied agents that improve with practice, sim-to-real reinforcement learning for manipulation, and reward models for post-training robot policies.
 
-    My research centers on reliably wiring vision-language-model semantics into the
-    robot-learning loop and understanding where it breaks: structured scene
-    understanding with calibrated uncertainty (DLONet), benchmarking the temporal
-    understanding of VLMs on real robot streams (RoboChrono), and steerable
-    discrete action generation for multi-task manipulation (VQActFlow). All of this
-    work is validated on real robots, including Kinova Gen3, Unitree G1, ALOHA-style
-    bimanual arms, and GIM's dual-arm platform.
-
-    Before Georgia Tech I studied Mathematics at HKUST (BSc, First Class Honours), with remote research collaborations at UC Berkeley and ETH Zurich.
+    At Georgia Tech I work with Prof. Ye Zhao in the LIDAR Lab and with Prof. Sehoon Ha. I am also a research intern at General Intelligence Machine (GIM). Before Georgia Tech I studied Mathematics at HKUST (BSc, First Class Honours), with exchange semesters at UC Berkeley and ETH Zurich.
   interests:
-    - Robot manipulation and vision-language-action models
-    - Reward and value models for VLA post-training
-    - Real-to-sim-to-real and simulation from video
-    - Agentic orchestration of robot skills
+    - Embodied agents that learn from experience
+    - Sim-to-real reinforcement learning for general manipulation
+    - Reward modeling for RL post-training of robot policies
 
 education:
   - school: Georgia Institute of Technology
@@ -204,6 +192,7 @@ experiences:
     project_page:
       slug: robochrono
       order: 1
+      has_paper: true
       title: "RoboChrono: Streaming Task Understanding on Real Robots"
       teaser: /images/projects/robochrono-overview.png
       excerpt: "A real-robot benchmark probing whether VLMs understand what a robot is doing right now, and what it should do next."

@@ -4,7 +4,8 @@ title: "VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Ma
 collection: publications
 category: published
 permalink: /publication/2026-06-19-vqactflow
-excerpt: 'Accepted, IEEE Robotics and Automation Letters (RA-L), 2026<br/><img src=''/images/projects/vqactflow.png''>'
+excerpt: 'Accepted, IEEE Robotics and Automation Letters (RA-L), 2026'
+authors: 'Zhigen Zhao, Mark Leggiero, Yipu Chen, <b>Haoran Liu</b>, Yifan Wu, Huishu Xue, Sirui Zhan, Ye Zhao'
 date: 2026-06-19
 venue: 'IEEE Robotics and Automation Letters (RA-L)'
 selected: true
